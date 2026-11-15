@@ -20,7 +20,8 @@ I recently completed a **Machine Learning Internship at SKIV**, where I worked o
 |---|---|
 | [FinGuard AI](https://github.com/anicdote/FinGuard-AI) | AI-assisted fraud detection and AML investigation platform |
 | [HSB Face Surveillance](https://github.com/anicdote/hsb-face-surveillance) | Real-time face recognition with pose-guided enrollment and a Flask API |
-| [6-DOF Robotic Arm](https://github.com/anicdote/6-DOF-Robotic_Arm) | ROS 2 and Gazebo robotic arm simulation |
+| [ROS 2 Robotic Arm](https://github.com/anicdote/6-DOF-Robotic_Arm) | ROS 2 package with robot-description assets, Gazebo/RViz launch files, and color-based pick-and-place scripts |
+| [Voice-Based Distress Detection](https://github.com/anicdote/CODE-01) | Speech-processing prototype combining keyword detection, transcription, voice analysis, and contact alerts |
 | [MediaPipe Face Detector](https://github.com/anicdote/mediapipe-face-detector) | Real-time webcam face detection |
 
 ## Technical Interests & Tools
