@@ -24,6 +24,13 @@ I recently completed a **Machine Learning Internship at SKIV**, where I worked o
 | [Voice-Based Distress Detection](https://github.com/anicdote/CODE-01) | Speech-processing prototype combining keyword detection, transcription, voice analysis, and contact alerts |
 | [MediaPipe Face Detector](https://github.com/anicdote/mediapipe-face-detector) | Real-time webcam face detection |
 
+## Collaborative Engineering Project
+
+**[AI-Powered Predictive Adaptive Active Suspension Control System](https://github.com/Prateek-0506/Anirudh_S_Active_Suspension_Control)**  
+*Collaborative project with Prateek H · MATLAB, Simulink, Control Systems, Signal Processing*
+
+Contributed to the MATLAB/Simulink implementation and project documentation. My GitHub contributions include the Simulink model and MATLAB components for adaptive PD gain scheduling, kNN-based road classification, predictive disturbance logic, performance analysis, and the interactive suspension dashboard, along with README updates and simulation-result documentation.
+
 ## Technical Interests & Tools
 
 **Languages:** Python, MATLAB
