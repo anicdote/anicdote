@@ -13,6 +13,7 @@ I recently completed a **Machine Learning Internship at SKIV**, where I worked o
 - Model Evaluation and Benchmarking
 - LLM Applications and Retrieval-Augmented Generation
 - AI Engineering
+- Robotics & Simulation
 
 ## Selected Projects
 
