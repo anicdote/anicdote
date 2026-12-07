@@ -19,6 +19,7 @@ I recently completed a **Machine Learning Internship at SKIV**, where I worked o
 | Project | Overview |
 |---|---|
 | [AUV Digital Twin](https://github.com/anicdote/auv-digital-twin) | Underwater vehicle simulation and perception prototype with a browser-based digital twin, a separate YOLO/depth-estimation pipeline, and MATLAB/Simulink control integration |
+| [Autonomous Pipeline Inspection Robot](https://github.com/anicdote/Autonomous-Pipeline-Inspection-Robot) | ROS 2 Jazzy and Gazebo Harmonic simulation of a differential-drive robot navigating a Z-shaped pipeline, detecting an obstruction with LiDAR, turning around, and returning to the entrance |
 | [FinGuard AI](https://github.com/anicdote/FinGuard-AI) | AI-assisted fraud detection and AML investigation platform |
 | [HSB Face Surveillance](https://github.com/anicdote/hsb-face-surveillance) | Real-time face recognition with pose-guided enrollment and a Flask API |
 | [ROS 2 Robotic Arm](https://github.com/anicdote/6-DOF-Robotic_Arm) | ROS 2 package with robot-description assets, Gazebo/RViz launch files, and color-based pick-and-place scripts |
